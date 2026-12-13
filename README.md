@@ -59,7 +59,7 @@ python train.py
 python app.py
 ```
 
-Training downloads MNIST, generates synthetic digits, trains for up to 15 epochs (stops early at 96% val accuracy), and saves `model.hdf5`.
+Training downloads MNIST, generates synthetic digits, trains for up to 20 epochs (stops early at 96% val accuracy), and saves `model.hdf5`.
 
 ---
 
@@ -77,11 +77,11 @@ Training downloads MNIST, generates synthetic digits, trains for up to 15 epochs
 
 **Solved on paper** (hardest difficulty, puzzle #105931 — solved in 0.0058s)
 
-![Solved on paper](Results/SolvedonPaper.png)
+![Solved on paper](Images/Results/SolvedonPaper.png)
 
 **Solved on a digital tablet screen** (solved in 0.0035s)
 
-![Solved on digital screen](Results/SolvedonDigitalScreen.png)
+![Solved on digital screen](Images/Results/SolvedonDigitalScreen.png)
 
 ---
 
